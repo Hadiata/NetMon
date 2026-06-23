@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and databases
+netmon.log
+netmon.db
+*.db
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Configuration (personal)
+.netmon_config.yaml

@@ -1,0 +1,34 @@
+netmon/
+├── requirements.txt
+├── build_exe.py
+├── src/
+│   ├── main.py
+│   ├── config/
+│   │   ├── settings.py
+│   │   └── default_config.yaml
+│   ├── models/
+│   │   ├── target.py
+│   │   ├── ping_result.py
+│   │   └── traceroute_result.py
+│   ├── services/
+│   │   ├── pinger.py
+│   │   └── proxy.py
+│   ├── monitoring/
+│   │   ├── monitor.py
+│   │   └── target_manager.py
+│   ├── database/
+│   │   └── db_manager.py
+│   ├── charts/
+│   │   └── live_ping_chart.py
+│   ├── ui/
+│   │   ├── main_window.py
+│   │   ├── ping_panel.py
+│   │   ├── multi_target_panel.py
+│   │   ├── traceroute_panel.py
+│   │   ├── add_target_dialog.py
+│   │   ├── proxy_dialog.py
+│   │   ├── settings_dialog.py
+│   │   └── styles.py
+│   └── logging_sys/
+│       └── logger.py
+└── (optional tests/ folder)
