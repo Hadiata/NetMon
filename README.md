@@ -59,8 +59,3 @@ The executable will be created in the `dist/` folder.
 
 This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.
 
----
-
-## Version
-
-**0.0.1** – see `src/version.py`
