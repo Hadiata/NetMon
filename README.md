@@ -23,7 +23,31 @@ A real-time network monitoring tool with multi-target ping, live charts, tracero
 ## Requirements
 
 - **Python 3.9** or newer  
-- Install dependencies:
+
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+Quick Start
+Clone the repository:
+
+bash
+git clone https://github.com/Hadiata/NetMon.git
+cd NetMon
+Install requirements:
+
+bash
+pip install -r requirements.txt
+Run the application:
+
+bash
+python -m src.main
+Note: On Windows, run as Administrator if you need ICMP pings.
+
+Build EXE (Windows x64)
+bash
+python build_exe.py
+The executable will be created in the dist/ folder.
+
+License
+This project is licensed under the MIT License – see the LICENSE file for details.
